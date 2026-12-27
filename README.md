@@ -1,6 +1,14 @@
 # ☕ Bloom Café — Sales & Demand Analytics
 ![Bloom Café Dashboard](<لقطة شاشة 2026-12-27 161259.png>)
 
+## 🌐 Explore the Live Project
+
+[☕ Visit Bloom Café Website](https://bloom-cafe-storybook.lovable.app)
+
+[📊 View Interactive Dashboard](https://datastudio.google.com/s/pJy5V1bFjtI)
+
+[📝 Product Entry Form](https://tally.so/r/zEYZKR)
+
 An end-to-end data science project developed as part of
 the Introduction to Data Science and Analysis course at
 An-Najah National University.
