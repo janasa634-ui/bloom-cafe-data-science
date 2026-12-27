@@ -1,4 +1,5 @@
 # ☕ Bloom Café — Sales & Demand Analytics
+![Bloom Café Dashboard](<لقطة شاشة 2026-12-27 161259.png>)
 
 An end-to-end data science project developed as part of
 the Introduction to Data Science and Analysis course at
